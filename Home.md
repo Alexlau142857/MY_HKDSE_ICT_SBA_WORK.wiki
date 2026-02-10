@@ -18,18 +18,18 @@ This project is a text-based program made with **C++20**. It provides a safe log
 
 ## How to Build & Run
 
-This project uses **C++20** features.
+This project uses **C++14** features.
 
 1. **Turn the code into a program (Compile):**
 
 ```bash
-g++ main.cpp -std=c++20 -o app
+g++ main.cpp -std=c++14 -o app
 
 ```
 
 2. **Run the program:**
 
 * **Windows:** `app.exe`
-* **Linux/macOS:** `./app`
+* **macOS:** `./app`
 
 ---
